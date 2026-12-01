@@ -1,0 +1,156 @@
+Phrase,Section
+what do i need to know,Brief
+need to know,Brief
+brief me,Brief
+brief,Brief
+summary,Brief
+overview,Brief
+everything,Brief
+before i go in,Before
+most important,Before
+top three,Before
+top 3,Before
+call sheet,Call
+my call sheet,Call
+what was agreed,Call
+anything agreed,Call
+what did they agree,Call
+what did we agree,Call
+start call,CallStart
+start the call,CallStart
+starting the call,CallStart
+start a call,CallStart
+begin call,CallStart
+im starting the call,CallStart
+priorities,Priorities
+priority,Priorities
+what should i do,Priorities
+what do i do,Priorities
+focus,Priorities
+actions,Priorities
+to do,Priorities
+fix,Priorities
+last visit,LastVisit
+last time,LastVisit
+last call,LastVisit
+previous visit,LastVisit
+what happened,LastVisit
+what did i do,LastVisit
+last order,LastVisit
+orders,LastVisit
+order,LastVisit
+notes,LastVisit
+note,LastVisit
+how am i doing,KPIs
+kpis,KPIs
+kpi,KPIs
+targets,KPIs
+target,KPIs
+on track,KPIs
+talking points,Talk
+what should i say,Talk
+what do i say,Talk
+pitch,Talk
+talk,Talk
+manager,Talk
+product_a at the tills,Tills
+product_a at the till,Tills
+product_a on the tills,Tills
+till point,Tills
+tills,Tills
+till,Tills
+checkouts,Tills
+placement,Tills
+core range,CoreRange
+core,CoreRange
+range,CoreRange
+product_c,CoreRange
+product_b,CoreRange
+toothbrush,CoreRange
+toothpaste,CoreRange
+product_a,CoreRange
+on the shelf,CoreRange
+shelf,CoreRange
+till sales,Sales
+sales,Sales
+epos,Sales
+selling,Sales
+growth,Sales
+how is it selling,Sales
+distribution,Gaps
+whats missing,Gaps
+missing,Gaps
+gaps,Gaps
+gap,Gaps
+opportunity,Gaps
+worth,Gaps
+msl,Gaps
+listings,Gaps
+quick fix,Gaps
+get it back,Gaps
+new listing,Gaps
+where am i today,Route
+my calls,Route
+calls today,Route
+todays calls,Route
+my route,Route
+route,Route
+today,Route
+tomorrow,Route
+monday,Route
+tuesday,Route
+wednesday,Route
+thursday,Route
+friday,Route
+saturday,Route
+sunday,Route
+how am i doing overall,Scorecard
+my scorecard,Scorecard
+scorecard,Scorecard
+my numbers,Scorecard
+my kpis,Scorecard
+my targets,Scorecard
+my points,Scorecard
+my score,Scorecard
+points,Scorecard
+my bonus,Scorecard
+overall,Scorecard
+leaderboard,Leaderboard
+leader board,Leaderboard
+league table,Leaderboard
+league,Leaderboard
+ranking,Leaderboard
+rankings,Leaderboard
+where do i rank,Leaderboard
+who is winning,Leaderboard
+whos winning,Leaderboard
+standings,Leaderboard
+till gaps,TillGaps
+till gap report,TillGaps
+tills report,TillGaps
+stores without product_a,TillGaps
+missing product_a,TillGaps
+lost tills,TillGaps
+core range gaps,CoreGaps
+core gaps,CoreGaps
+range gaps,CoreGaps
+core range report,CoreGaps
+gap stores,CoreGaps
+gap report,CoreGaps
+where to next,Next
+next store,Next
+next call,Next
+next shop,Next
+next one,Next
+where next,Next
+whats next,Next
+next,Next
+which stores have gaps,RouteGaps
+stores with gaps,RouteGaps
+gaps on my route,RouteGaps
+missing on my route,RouteGaps
+where are my gaps,RouteGaps
+route gaps,RouteGaps
+what can you do,Help
+how does this work,Help
+help,Help

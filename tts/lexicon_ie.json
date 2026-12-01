@@ -1,0 +1,30 @@
+{
+  "_about": "Pronunciation overrides for spoken replies, applied by tts.py before G2P. A plain value is a respelling, phonemised like ordinary text. A value in slashes is Kokoro/misaki British phonemes, used as given (A = 'ay' as in day, I = 'eye', Q = 'oh' as in go, W = 'ow' as in now, a leading mark = main stress, a lower mark = secondary stress). Keys match whole words, case-insensitively, with accents ignored. Irish places and first names; have someone Irish confirm them. See README.md.",
+  "entries": {
+    "Ardee": "/ɑːdˈiː/",
+    "Dunshaughlin": "/dʌnʃˈɒklɪn/",
+    "Abbeydorney": "/ˌabidˈɔːni/",
+    "Clonmel": "/klɒnmˈɛl/",
+    "Portlaoise": "/pɔːtlˈiːʃ/",
+    "Dun Laoghaire": "/dʌn lˈɪəɹi/",
+    "Naas": "/nˈAs/",
+    "Youghal": "/jˈɔːl/",
+    "Athlone": "/aθlˈQn/",
+    "Drogheda": "/dɹˈɒhədə/",
+    "Ballinasloe": "/bˌalɪnəslˈQ/",
+    "Cobh": "/kˈQv/",
+    "Rosscarbery": "/ɹɒskˈɑːbəɹi/",
+    "Pallaskenry": "/pˌaləskˈɛnɹi/",
+    "Mountmellick": "/mWntmˈɛlɪk/",
+    "Niamh": "/nˈiːv/",
+    "Padraig": "/pˈɔːdɹɪɡ/",
+    "Ciaran": "/kˈɪəɹən/",
+    "Eoin": "/ˈQɪn/",
+    "Roisin": "/ɹQʃˈiːn/",
+    "Grainne": "/ɡɹˈɔːnjə/",
+    "Cathal": "/kˈahəl/",
+    "Mairead": "/məɹˈAd/",
+    "Fionnuala": "/fɪnˈuːlə/",
+    "Tadhg": "/tˈIɡ/"
+  }
+}

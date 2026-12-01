@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoiceAI Live</title>
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/static/live.css">
+</head>
+<body>
+<div id="app" data-state="idle">
+  <header class="top">
+    <div class="brand">
+      <img src="/logo.png" alt="">
+      <span class="word">VoiceAI</span>
+      <span class="live-tag"><i></i>Live</span>
+    </div>
+    <div class="who">
+      <label class="persona"><span>Signed in as</span><select id="persona" aria-label="Signed in as"></select></label>
+      <span id="today" class="pill quiet"></span>
+    </div>
+    <div class="top-right">
+      <span id="state-pill" class="pill state">Starting…</span>
+      <button id="settings-btn" class="icon-btn" aria-label="Settings" title="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8.4-2.6.1-.9-.1-.9 2-1.6-2-3.4-2.4.9a7.6 7.6 0 0 0-1.6-.9L16 3.5h-4l-.4 2.6c-.6.2-1.1.5-1.6.9l-2.4-.9-2 3.4 2 1.6-.1.9.1.9-2 1.6 2 3.4 2.4-.9c.5.4 1 .7 1.6.9l.4 2.6h4l.4-2.6c.6-.2 1.1-.5 1.6-.9l2.4.9 2-3.4-2-1.6Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="call-banner" class="call-banner hidden" role="status">
+    <span class="rec"></span>
+    <span id="call-text">On call</span>
+    <span id="call-timer" class="timer">00:00</span>
+    <button id="call-end" class="btn small red" type="button">End call</button>
+  </div>
+
+  <main class="stage">
+    <section class="voice" aria-live="polite">
+      <div class="orb-wrap"><canvas id="orb" aria-hidden="true"></canvas></div>
+      <div id="you" class="caption you"></div>
+      <div id="assistant" class="caption assistant"></div>
+    </section>
+    <section class="panel">
+      <div id="card" class="card welcome">
+        <div class="card-kicker">Hands-free brief</div>
+        <h2>Walk in knowing.</h2>
+        <p>Tap the mic, then just talk. Try:</p>
+        <ul class="tries">
+          <li>“I’m at Bannerj Holywell, what do I need to know?”</li>
+          <li>“What’s missing?” · “How am I doing?”</li>
+          <li>“Start call” · “Number one is fixed” · “End call”</li>
+          <li>“What’s my next call?” · “Where am I on the league table?”</li>
+        </ul>
+        <p class="fine">Every figure comes from this week’s brief, by the same rules as the VoiceAI agent and app. Speech is recognised and spoken on this laptop: nothing leaves it.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dock">
+    <div id="chips" class="chips" aria-label="Suggestions"></div>
+    <div class="controls">
+      <form id="ask-form" class="ask" autocomplete="off">
+        <input id="ask" type="text" placeholder="Or type a question…" aria-label="Type a question">
+        <button type="submit" class="btn">Ask</button>
+      </form>
+      <button id="mic" class="mic" type="button" aria-label="Talk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5a3.5 3.5 0 0 0 3.5-3.5V5.5a3.5 3.5 0 1 0-7 0V11a3.5 3.5 0 0 0 3.5 3.5Zm6-3.5a.9.9 0 1 0-1.8 0 4.2 4.2 0 0 1-8.4 0 .9.9 0 1 0-1.8 0 6 6 0 0 0 5.1 5.9V20H8.5a.9.9 0 1 0 0 1.8h7a.9.9 0 1 0 0-1.8H12.9v-3.1A6 6 0 0 0 18 11Z"/></svg>
+      </button>
+    </div>
+    <div id="mic-meter" class="mic-meter" hidden><span>Mic:</span><span id="mic-name">Microphone</span><span class="bar"><i id="mic-level"></i></span></div>
+    <div class="foot-note"><span id="data-note"></span><span class="sep">·</span><span>Space: talk or interrupt</span></div>
+  </footer>
+
+  <div id="settings" class="sheet hidden" role="dialog" aria-label="Settings">
+    <h3>Settings</h3>
+    <label>Microphone <select id="mic-device"></select></label>
+    <label>Voice <select id="voice"></select></label>
+    <label>Speed <input id="speed" type="range" min="0.85" max="1.2" step="0.05" value="1"><output id="speed-out">1.00</output></label>
+    <label class="toggle"><input id="barge" type="checkbox"> Interrupt by talking <small>(best with a headset)</small></label>
+    <label>Date for rehearsal <input id="today-input" type="date"></label>
+    <button id="settings-close" class="btn" type="button">Done</button>
+  </div>
+</div>
+<script src="/static/live.js"></script>
+</body>
+</html>

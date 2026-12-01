@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+.uv/
+cache/
+live_cache/
+models/
+*.wav
+*.mp3
+data/
+config/tenant.json
+.env
+

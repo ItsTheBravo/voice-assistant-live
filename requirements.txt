@@ -1,0 +1,5 @@
+﻿numpy
+soundfile
+aiohttp
+faster-whisper
+pytest

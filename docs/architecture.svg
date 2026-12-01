@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1538 194" width="1538" height="194" role="img" aria-label="Offline voice pipeline: nothing leaves the laptop" font-family="Segoe UI, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b4"/></marker></defs>
+<rect width="1538" height="194" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#1b2430">Offline voice pipeline: nothing leaves the laptop</text>
+<rect x="24" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="36" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Microphone</text>
+<text x="36" y="134.0" font-size="11" fill="#5b6675">browser, echo-cancelled</text>
+<rect x="284" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="296" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Voice activity</text>
+<text x="296" y="134.0" font-size="11" fill="#5b6675">Silero VAD: speech or noise</text>
+<rect x="544" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Speech to text</text>
+<text x="556" y="134.0" font-size="11" fill="#5b6675">Whisper tiny, then base</text>
+<rect x="804" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#2457a6" stroke-width="1.6"/>
+<text x="816" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Brain</text>
+<text x="816" y="134.0" font-size="11" fill="#5b6675">tidy, then the same fixed rules</text>
+<rect x="1064" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="1076" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Speech</text>
+<text x="1076" y="134.0" font-size="11" fill="#5b6675">Kokoro, sentence by sentence</text>
+<rect x="1324" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="1336" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Speaker</text>
+<text x="1336" y="134.0" font-size="11" fill="#5b6675">first words play early</text>
+<path d="M214,120.0 C249.0,120.0 249.0,120.0 284,120.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M474,120.0 C509.0,120.0 509.0,120.0 544,120.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,120.0 C769.0,120.0 769.0,120.0 804,120.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M994,120.0 C1029.0,120.0 1029.0,120.0 1064,120.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M1254,120.0 C1289.0,120.0 1289.0,120.0 1324,120.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="24" y="176" font-size="12" fill="#5b6675">No cloud speech, no AI writing the answers. The server listens on 127.0.0.1 only.</text>
+</svg>

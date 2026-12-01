@@ -1,0 +1,160 @@
+tests/test_build_audio.py::test_a_text_is_made_once_and_then_reused
+tests/test_build_audio.py::test_each_clip_carries_the_pronunciations_its_text_uses
+tests/test_build_audio.py::test_the_hash_changes_with_the_text_voice_and_a_pronunciation_it_uses
+tests/test_hearing.py::test_words_made_up_from_noise_are_doubted[Product A, Product A]
+tests/test_live_brain.py::test_a_call_from_start_to_end_keeps_the_conversations_memory
+tests/test_live_brain.py::test_a_call_starts_and_ends_in_everyday_words[Check in-I'm checking out]
+tests/test_live_brain.py::test_a_call_starts_and_ends_in_everyday_words[start the visit-That's me done]
+tests/test_live_brain.py::test_a_call_starts_and_ends_in_everyday_words[Starting my call-Wrap up]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[Can you hear me?]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[Good morning]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[Hello]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[Hey VoiceAI]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[How's it going?]
+tests/test_live_brain.py::test_a_greeting_is_answered_with_the_days_calls[VoiceAI]
+tests/test_live_brain.py::test_a_known_place_is_never_taken_for_a_conversation_word
+tests/test_live_brain.py::test_a_misheard_place_is_corrected_once_and_said_back
+tests/test_live_brain.py::test_a_misheard_turn_keeps_the_list_just_offered
+tests/test_live_brain.py::test_a_nod_is_not_answered[Excuse me]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Got it]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Grand]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Grandi.]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Great stuff]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Ground call,]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Ground,]
+tests/test_live_brain.py::test_a_nod_is_not_answered[No]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Okay]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Sound.]
+tests/test_live_brain.py::test_a_nod_is_not_answered[Thank.]
+tests/test_live_brain.py::test_a_pick_from_the_list_opens_that_store
+tests/test_live_brain.py::test_a_store_chain_place_or_code_is_noticed[Bannerd Swords, what do I need to know?]
+tests/test_live_brain.py::test_a_store_chain_place_or_code_is_noticed[How's Banneri doing?]
+tests/test_live_brain.py::test_a_store_chain_place_or_code_is_noticed[I'm at Bannerj Holywell]
+tests/test_live_brain.py::test_a_store_chain_place_or_code_is_noticed[Bannern Rush]
+tests/test_live_brain.py::test_a_store_chain_place_or_code_is_noticed[STO12345 what's missing]
+tests/test_live_brain.py::test_a_word_far_from_anything_known_isnt_guessed
+tests/test_live_brain.py::test_an_outcome_said_twice_counts_once_and_the_latest_wins
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[End call.]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[How am I doing?]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Number one is fixed.]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Start call.]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Thanks.]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Today's podcast]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Two agreed for Friday.]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[What's left?]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[What's missing?]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[What's my next call?]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Where am I on the league table?]
+tests/test_live_brain.py::test_commands_and_follow_ups_name_no_place[Who are you?]
+tests/test_live_brain.py::test_every_answer_is_the_agents_answer
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[Any activations?-store-Priorities]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[How many calls have I got?-route-Route]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[How much money is at stake?-store-Gaps]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[How's my month going?-scorecard-None]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[How's the store doing?-store-KPIs]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[What should I order?-store-Gaps]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[What's after this?-next-None]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[What's my day look like?-route-Route]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[What's my plan for tomorrow?-route-Route]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[What's not ranged?-store-Gaps]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[When was I last here?-store-LastVisit]
+tests/test_live_brain.py::test_everyday_phrasings_reach_the_agents_answer[Where's my first call?-next-None]
+tests/test_live_brain.py::test_help_is_said_with_one_of_the_reps_own_stores_and_no_codes
+tests/test_live_brain.py::test_mishearings_seen_on_recordings_are_put_right[End call, end call.-callend-]
+tests/test_live_brain.py::test_mishearings_seen_on_recordings_are_put_right[Start Cool.-callstart-start call]
+tests/test_live_brain.py::test_mishearings_seen_on_recordings_are_put_right[To agreed for Friday.-outcome-2 agreed for friday]
+tests/test_live_brain.py::test_mishearings_seen_on_recordings_are_put_right[What left?-left-]
+tests/test_live_brain.py::test_questions_outside_the_brief_get_a_fixed_line
+tests/test_live_brain.py::test_spoken_replies_carry_no_codes_or_markup_and_name_the_store
+tests/test_live_brain.py::test_start_call_with_a_store_open_still_starts_it
+tests/test_live_brain.py::test_start_call_with_no_store_asks_which_store[begin the visit]
+tests/test_live_brain.py::test_start_call_with_no_store_asks_which_store[start call]
+tests/test_live_brain.py::test_start_call_with_no_store_asks_which_store[Start cool.]
+tests/test_live_brain.py::test_start_call_with_no_store_asks_which_store[Starting my call.]
+tests/test_live_brain.py::test_stopping_the_podcast_doesnt_start_it_again[pause the podcast]
+tests/test_live_brain.py::test_stopping_the_podcast_doesnt_start_it_again[Stop playing.]
+tests/test_live_brain.py::test_stopping_the_podcast_doesnt_start_it_again[stop the podcast]
+tests/test_live_brain.py::test_thanks_repeat_and_stop_never_reach_the_lookup
+tests/test_live_brain.py::test_the_lock_holds_and_the_owner_sees_every_store
+tests/test_live_brain.py::test_the_podcast_is_each_reps_own
+tests/test_live_brain.py::test_the_podcast_is_played_in_its_hosts_voices[Play my podcast]
+tests/test_live_brain.py::test_the_podcast_is_played_in_its_hosts_voices[Play the daily briefing]
+tests/test_live_brain.py::test_the_podcast_is_played_in_its_hosts_voices[Today's podcast]
+tests/test_live_brain.py::test_the_podcast_is_played_in_its_hosts_voices[VoiceAI Daily]
+tests/test_live_brain.py::test_the_quick_words_are_answered_only_when_sure_and_naming_no_place
+tests/test_live_brain.py::test_the_recogniser_is_given_names_not_commands
+tests/test_live_brain.py::test_the_recogniser_is_told_the_reps_places_first
+tests/test_live_brain.py::test_the_same_conversation_says_the_same_words
+tests/test_live_brain.py::test_the_week_is_counted_from_the_journey_plan
+tests/test_live_brain.py::test_tomorrows_podcast_is_tomorrows
+tests/test_live_brain.py::test_trying_the_quick_words_changes_nothing
+tests/test_live_brain.py::test_wake_words_and_fillers_are_dropped_from_the_start_only[client ai what's missing?-what's missing]
+tests/test_live_brain.py::test_wake_words_and_fillers_are_dropped_from_the_start_only[Hey VoiceAI, I'm at Bannerj Holywell-I'm at Bannerj Holywell]
+tests/test_podcast.py::test_a_day_with_no_calls_says_when_the_next_are
+tests/test_podcast.py::test_a_rep_with_no_dated_plan_hears_their_stores_with_most_to_fix
+tests/test_podcast.py::test_an_unknown_rep_is_refused
+tests/test_podcast.py::test_every_figure_said_is_in_the_brief
+tests/test_podcast.py::test_every_reps_episode_on_every_day_of_the_window_fits
+tests/test_podcast.py::test_hand_overs_have_no_figures_or_store_names_and_change_with_the_day
+tests/test_podcast.py::test_nothing_said_has_a_store_code_or_markup
+tests/test_podcast.py::test_the_calls_with_most_at_stake_come_first_in_order
+tests/test_podcast.py::test_the_episode_welcomes_the_rep_and_counts_the_days_calls
+tests/test_podcast.py::test_the_hosts_hand_over_with_a_question_the_next_line_answers
+tests/test_podcast.py::test_the_hosts_take_turns
+tests/test_podcast.py::test_the_last_working_days_wins_come_from_the_outcome_log
+tests/test_podcast.py::test_the_league_table_line_is_the_reps_own_team
+tests/test_podcast.py::test_the_same_brief_gives_the_same_episode
+tests/test_podcast_writer.py::test_a_changed_line_a_moved_line_or_a_bad_link_is_refused
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[And the seventh one?-a figure]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[Any good news, Sam?-judges]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[-empty]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[Hopefully a quiet one?-judges]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[Is Bartholomew in today?-a name]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[Let me tell you about the stores today.-not a question]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[So tell me Sam what else is there on the list for the rep this morning?-too long]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[What about Bannerj Holywell?-a name]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[What about the 11 calls?-a figure]
+tests/test_podcast_writer.py::test_a_link_with_a_figure_name_or_judgement_or_that_isnt_a_short_question_is_left_out[What's the main concern today?-judges]
+tests/test_podcast_writer.py::test_a_saved_episode_is_not_used_when_the_brief_has_changed_or_it_fails_the_checks
+tests/test_podcast_writer.py::test_a_saved_episode_with_links_is_used_with_a_note_saying_so
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[And what's on the route, Alex?]
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[Anything else for Cara?]
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[Can I ask what's due today?]
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[Over to you, Sam.]
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[So, Sam, where's the most at stake?]
+tests/test_podcast_writer.py::test_a_short_question_with_no_figure_name_or_judgement_is_kept[What's next on the list?]
+tests/test_podcast_writer.py::test_links_go_at_the_end_of_the_line_before_said_by_its_host
+tests/test_podcast_writer.py::test_links_may_add_at_most_three_tenths_of_the_words
+tests/test_podcast_writer.py::test_the_fixed_episode_and_one_with_good_links_pass
+tests/test_podcast_writer.py::test_the_models_answer_is_read_one_link_a_line
+tests/test_podcast_writer.py::test_the_name_list_holds_stores_products_and_reps_but_not_everyday_words
+tests/test_podcast_writer.py::test_the_prompt_carries_every_line_and_asks_for_the_slots
+tests/test_spoken.py::test_a_moved_store_has_its_clips_under_both_reps
+tests/test_spoken.py::test_calls_clips_only_for_days_with_calls
+tests/test_spoken.py::test_clip_names_follow_the_contract
+tests/test_spoken.py::test_clips_are_short
+tests/test_spoken.py::test_convenience_reps_get_only_planned_stores
+tests/test_spoken.py::test_counts
+tests/test_spoken.py::test_every_figure_said_is_in_the_lines_it_was_built_from
+tests/test_spoken.py::test_every_rep_has_their_four_answers
+tests/test_spoken.py::test_every_store_clip_starts_with_the_store_name
+tests/test_spoken.py::test_fixture_clip_names
+tests/test_spoken.py::test_multiples_reps_get_all_their_stores
+tests/test_spoken.py::test_no_store_code_markup_or_emoji_is_said
+tests/test_spoken.py::test_records_hold_the_text_the_engine_gets
+tests/test_spoken.py::test_rep_answers
+tests/test_spoken.py::test_speakable[BANNERB, KPI and Bannerq-BANNERB, KPI and Bannerq]
+tests/test_spoken.py::test_speakable[Volume \xb7 BANNERB: 278 of 138 cases (201.4%)-Volume. BANNERB: 278 of 138 cases, 201.4%]
+tests/test_spoken.py::test_the_clip_rules_are_the_apps
+tests/test_spoken.py::test_the_command_line
+tests/test_spoken.py::test_the_engine_applies_exactly_the_lexicon_entries_named
+tests/test_spoken.py::test_the_engine_says_every_figure_and_symbol_left
+tests/test_spoken.py::test_the_pronunciation_list
+tests/test_spoken.py::test_the_same_brief_gives_the_same_clips
+tests/test_spoken.py::test_voices_that_read_text_get_the_spellings
+tests/test_store_lookup.py::test_aliases_are_unique_and_kinds_are_right
+tests/test_store_lookup.py::test_call_sheet_questions[last call at bannerq rush--store-STO7713-LastVisit]
+tests/test_store_lookup.py::test_chains_come_from_every_full_name
+tests/test_store_lookup.py::test_intent_phrases_are_stored_prepared_like_the_text
+tests/test_live_brain.py::test_common_words_are_never_taken_for_a_chain
