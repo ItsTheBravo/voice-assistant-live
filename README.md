@@ -1,5 +1,7 @@
 # Offline voice assistant for field reps
 
+[![CI](https://github.com/ItsTheBravo/voice-assistant-live/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsTheBravo/voice-assistant-live/actions/workflows/ci.yml) [![Runs from a clean clone](https://github.com/ItsTheBravo/voice-assistant-live/actions/workflows/run-from-clone.yml/badge.svg)](https://github.com/ItsTheBravo/voice-assistant-live/actions/workflows/run-from-clone.yml)
+
 A hands-free voice assistant that runs entirely on a laptop: it listens, understands, answers from a fixed set of rules and speaks the answer, with no cloud speech service and no AI writing the answers. This is an anonymised copy of a real work proof of concept: client, retailer, product and rep names are placeholders, and there is no real data, recordings or models.
 
 ![Offline voice pipeline](docs/architecture.svg)
@@ -12,12 +14,34 @@ A hands-free voice assistant that runs entirely on a laptop: it listens, underst
 - **Podcast** (`tools/podcast.py`, `live/make_podcast.py`): a two-host daily summary of each rep's day, written from the same figures and rules, with fixed text and scripted hand-offs between the hosts. `docs/podcast_writer_experiment.md` records why a small language model was tried for the script and rejected: its checks caught it changing meanings while keeping the figures.
 - **Privacy:** nothing leaves the laptop. The server listens on localhost only.
 
-## How to run
+## How to run it
 
+You need Git and Python 3.12.
+
+**Windows (PowerShell)**
 ```powershell
-py -m pip install pytest numpy soundfile aiohttp
-py -m pytest -q
+git clone https://github.com/ItsTheBravo/voice-assistant-live.git
+cd voice-assistant-live
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install pytest numpy soundfile aiohttp playwright
+python -m playwright install chromium
+python -m pytest -q
 ```
+If PowerShell blocks `Activate.ps1`, skip it and type `.venv\Scripts\python` in place of `python`.
+
+**macOS**
+```bash
+git clone https://github.com/ItsTheBravo/voice-assistant-live.git
+cd voice-assistant-live
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install pytest numpy soundfile aiohttp playwright
+python -m playwright install chromium
+python -m pytest -q
+```
+
+The tests need no microphone, models or data. The `run-from-clone` workflow runs these steps on Windows and macOS whenever this section changes.
 
 A full run needs the models, which are not included: set up `tts/` with `tts\setup.ps1` (Kokoro, plus its own virtual environment), install `faster-whisper` and Silero VAD, point `VOICEAI_TTS_HOME` at the `tts` folder, and provide your own weekly extract (`data/brief.json`) built with the rep assistant (see the `rep-brief-agent` repo). Then `live\start_live.ps1` starts the server and opens the page.
 
@@ -28,9 +52,11 @@ A full run needs the models, which are not included: set up `tts/` with `tts\set
 - No recordings, models, extracts or caches are committed (`.gitignore`).
 - Audio is not kept unless you opt in; see [docs/DATA_PROTECTION.md](docs/DATA_PROTECTION.md).
 
-## What it proves
+## What this proves
 
-A complete offline speech pipeline (voice activity detection, speech recognition, deterministic answers, neural text-to-speech and streaming playback) with tests, built around exactness rather than generation.
+- A complete offline speech pipeline on a laptop's CPU: voice activity detection, speech recognition, deterministic answers, neural text-to-speech and streaming playback.
+- Exactness over generation: answers come from the same fixed rules as the text assistant, so a figure is never rephrased, and a small language model tried for the podcast script was rejected when its checks caught it changing meanings.
+- Front-end behaviour tested without hardware: Playwright tests drive the real page against a scripted WebSocket.
 
 ## Tests
 
@@ -39,4 +65,6 @@ A complete offline speech pipeline (voice activity detection, speech recognition
 **Browser tests (Playwright).** `tests/test_live_page_e2e.py` runs the page's real JavaScript in a real browser with the server replaced by a scripted WebSocket (`route_web_socket`), so each test pushes exactly the messages the real server sends and checks what the page does: connecting and saying hello, hearing then thinking then answering, suggestion chips, typed questions, a cough being dropped, unclear speech asking again, losing and regaining the server, and switching rep. No microphone, models or data are needed. The same approach covers the grounded-answer-demo web page.
 
 
-484 tests pass in this copy and 164 are skipped because they need the private weekly extract or were written against real names (listed in `tests/needs_private_inputs.txt`).
+489 tests pass in this copy (CI, 1 Dec 2026) and 161 are skipped because they need the private weekly extract or were written against real names (listed in `tests/needs_private_inputs.txt`).
+
+Built with GitHub Copilot and Claude Code.
