@@ -2,7 +2,7 @@
 
 Everything here is deterministic and free of I/O so it can be unit-tested. tools/build_client_extract.py gathers the
 facts (the KPI pipeline's October store states and rep packs, field system visits, orders and survey answers, Wholesalerb
-EPOS, the Distribution Suite, the Convenience journey plan and the outcomes reps logged at earlier visits); this module
+EPOS, the distribution dashboard, the Convenience journey plan and the outcomes reps logged at earlier visits); this module
 only turns those facts into tiles and lines.
 
 Severity: 2 is a problem (red marker), 1 is information, 0 is good news.
@@ -42,7 +42,7 @@ NOTE_MAX = 160
 NOTE_VISITS = 3          # a note is shown only if it was left at one of the store's last three completed visits
 QUIET_NOTES = frozenset({"na", "n/a", "none", "no", "nothing", "-", ".", "ok", "n a"})
 GAP_LINES_SHOWN = 10
-# Distribution Suite actions, in the order a rep should take them (Action.csv "Action Order").
+# Distribution dashboard actions, in the order a rep should take them (Action.csv "Action Order").
 ACTIONS = ("Quick fix", "Get it back", "New listing")
 # Lines a rep can log an outcome against: the asks in these tiles. Rules in INFO_RULES are facts to read, not asks (the
 # call sheet's order, contact and display lines too: field system stays the record for orders).
@@ -104,7 +104,7 @@ def item_of(rule: str) -> str:
 
 
 def gap_rule(gap: GapItem, kind: str = "gap") -> str:
-    """A distribution gap's rule: the Distribution Suite's own item key (range and product code, "|" written as "/"), as
+    """A distribution gap's rule: the distribution dashboard's own item key (range and product code, "|" written as "/"), as
     a product's name repeats across Banneri ranges; the name when there's no key."""
     return item_rule(kind, (gap.key or gap.item).replace("|", "/"))
 
@@ -228,7 +228,7 @@ class GapItem:
     action: str                     # Quick fix | Get it back | New listing
     peer: float | None = None       # peer-group median € a month, when that's the basis
     range_name: str = ""
-    key: str = ""                   # the Distribution Suite's ItemKey ("Banneri MSL|60000000206623"): range and product
+    key: str = ""                   # the distribution dashboard's ItemKey ("Banneri MSL|60000000206623"): range and product
 
 
 @dataclass(frozen=True)
@@ -583,7 +583,7 @@ def sales_lines(store: StoreFacts) -> list[tuple[str, int, str]]:
 def gaps_tile(store: StoreFacts) -> tuple[str, str, int]:
     d = store.dist
     if not d.matched:
-        return "No data", "This store isn't in the Distribution Suite (no till or order data)", SEVERITY_INFO
+        return "No data", "This store isn't in the distribution dashboard (no till or order data)", SEVERITY_INFO
     if not d.expected:
         return "Nothing expected", f"No expected lines for this store in {d.month}", SEVERITY_INFO
     if not d.gaps:
